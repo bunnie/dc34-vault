@@ -3,6 +3,8 @@
 > [!WARNING]
 > Loading your own firmware onto your badge will wipe the light encryption key and cause your badge to enter developer mode.
 
+NOTICE: this repo is now orphaned and will be archived soon, as it is now merged into xous-core. It only existed in the bunnie github repository because it had to be private before the conference, now that it is public, it will be maintained as part of xous-core. Please direct all future PR's to xous-core. The Tetris PR will eventually be migrated as a separate app, so the repo will remain active until that to-do is done.
+
 This is the `vault` application as customized for Defcon34.
 
 It provides the in-conference badge interactivity, namely, customizing lights by scanning encrypted QR codes between badges.
